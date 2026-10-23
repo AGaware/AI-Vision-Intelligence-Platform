@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+ai-vision/
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Testing and tooling
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ML experiments and generated outputs
+mlruns/
+runs/
+weights/
+
+# Local datasets
+data/raw/
+data/processed/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
